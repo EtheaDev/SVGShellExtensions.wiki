@@ -1,5 +1,5 @@
 ## Index
-* [Installation](Installation-process)
+* [Installation](Installation-Process)
   * [Download and Setup](Download-and-Setup)
 * [Overview of SVG Shell Extensions](Overview-SVG-Shell-Extensions)
   * [Overview Preview Panel](Overview-Preview-Panel)
