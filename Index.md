@@ -1,0 +1,12 @@
+## Index
+* [Installation](Installation-process)
+  * [Download and Setup](Download-and-Setup)
+* [Overview of SVG Shell Extensions](Overview-SVG-Shell-Extensions)
+  * [Overview Preview Panel](Overview-Preview-Panel)
+  * [Overview Thumbnails](Overview-Thumbnails)
+  * [Overview Context-Menu](Overview-Context-Menu)
+* [Overview SVG Text Editor](Overview-SVG-Text-Editor) 
+  * [Using the SVG Text Editor](Using-The-SVG-Text-Editor)
+  * [Preview of the SVG Image](Preview-of-the-SVG-Image)
+  * [Settings of SVG Text Editor](Settings-of-SVG-Text-Editor)
+* [FAQ](FAQ)
