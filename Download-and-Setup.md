@@ -12,4 +12,4 @@ The program will be installed in the directory: <br>
 `C:\Program Files\Ethea\SVGShellExtensions`
 
 
-[1]: https://github.com/EtheaDev/SVGShellExtensions/releases/latest
+[1]: https://github.com/EtheaDev/SVGShellExtensions/releases/latest/download/SVGShellExtensionsSetup.exe
