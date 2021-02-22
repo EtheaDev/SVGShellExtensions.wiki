@@ -1,15 +1,12 @@
-## Steps for installation
+## About the installation
 
-- Download the [latest version][1] of the program and run it.
-- Choose the language of the application between English and Italian.
-- Close all other running applications.
-- Accept the terms of the license agreement.
-- Choose whether to include Shell Extensions in the installation or not. (Windows Explorer SVG Preview and Thumbnails)
-- Choose your icons creation preference.
-- Start the installation.
+### SVGShellExtensions has two components:
 
-The program will be installed in the directory: <br>
-`C:\Program Files\Ethea\SVGShellExtensions`
+- **SVG Text Editor** an SVG text editor that allows real-time image preview.
+- **Shell Extensions** a component that enables SVG images preview from Windows file explorer.
+
+Download the [latest version][1] of the program to proceed with the installation or go [Download and Setup][2] for more information about the steps to follow.
 
 
 [1]: https://github.com/EtheaDev/SVGShellExtensions/releases/latest
+[2]: Download-and-Setup
