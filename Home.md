@@ -19,7 +19,7 @@ Click to download the [SVGShellExtensionsSetup.exe](https://github.com/EtheaDev/
 
 WARNING: currently the installer is not signed with a certificate: beware of blocking by Windows or antivirus.
 
-Look at this short video (1'47'') how to dowload, setup and use it:
+Look at this short video (1'47'') how to download, setup and use it:
 
 [![SVGShellExtensions](https://img.youtube.com/vi/B7hir4BGSJQ/0.jpg)](https://www.youtube.com/watch?v=B7hir4BGSJQ)
 
@@ -54,7 +54,7 @@ Third Party libraries and tools used:
 
 - TSVG Library - http://www.mwcs.de
 
-![Delphi 10.4 Sydney Support](/Setup/SupportingDelphi.jpg)
+![Delphi 10.4 Sydney Support](https://github.com/EtheaDev/SVGShellExtensions/raw/main/Setup/SupportingDelphi.jpg)
 
 Related links: https://www.embarcadero.com/ - https://learndelphi.org/
 
