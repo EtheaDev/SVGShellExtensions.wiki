@@ -3,6 +3,10 @@
 - **SVG Text Editor** an SVG text editor that allows real-time image preview.
 - **Shell Extensions** a component that enables SVG images preview from Windows file explorer.
 
+### Requirements
+
+- Supports Windows Vista, 7, 8 and 10 (only for 64 bits)
+
 ### Installation
 
 - Download the [latest version][1] of the program to proceed with the installation.
