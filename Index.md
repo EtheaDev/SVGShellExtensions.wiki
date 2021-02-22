@@ -1,4 +1,6 @@
 ## Index
+* [Home](Home)
+  * [Index](Index)
 * [Installation](Installation-Process)
   * [Download and Setup](Download-and-Setup)
 * [Overview of SVG Shell Extensions](Overview-SVG-Shell-Extensions)
