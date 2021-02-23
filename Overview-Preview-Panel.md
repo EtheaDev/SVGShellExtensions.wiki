@@ -1,4 +1,4 @@
-# Panel Preview Features
+# Features
 
 ## The integration with the panel preview in Windows file explorer allows the user to access features such as the preview of the SVG image and text. 
 
