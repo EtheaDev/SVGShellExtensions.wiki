@@ -39,6 +39,21 @@
 - The tools are in the left side menu.
 - The SVG parser error panel is in the lower right corner below the image preview.
 
+### Search text.
+
+This tool can be useful for finding specific words in large SVG files and its power becomes even greater when combined with the replace tool.
+
+Its search filters include options like case sensitivity, whole words only, and so on. <sup>*img 3*</sup>
+
+<br>
+<span align="center">
+
+  ![img 1: Preview Panel Overview](https://github.com/EtheaDev/SVGShellExtensions/raw/main/Images/SearchText.png)
+  #### Image 3
+
+</span>
+<br>
+
 ### SVG parser error panel.
 
 It helps by warning of the different types of errors when the SVG syntax is not correct.
