@@ -11,7 +11,7 @@ As the thumbnails are displayed on a transparent background, it is expected that
 <br>
 <span align="center">
 
-  ![img 1: Preview Panel Overview](https://github.com/EtheaDev/SVGShellExtensions/raw/main/Images/PreviewThumbnailsDark.png)
+  ![img 1: Preview Thumbnails Dark](https://github.com/EtheaDev/SVGShellExtensions/raw/main/Images/PreviewThumbnailsDark.png)
   #### Image 1
 
 </span>
