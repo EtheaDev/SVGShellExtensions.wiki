@@ -17,7 +17,7 @@
 <br>
 <span align="center">
 
-  ![img 1: Preview Panel Overview](https://github.com/EtheaDev/SVGShellExtensions/raw/main/Images/PreviewThumbnailsLight.png)
+  ![img 1: Preview Panel Light](https://github.com/EtheaDev/SVGShellExtensions/raw/main/Images/PreviewThumbnailsLight.png)
   #### Image 1
 
 </span>
@@ -28,7 +28,7 @@
 <br>
 <span align="center">
 
-  ![img 2: Preview Panel Overview](https://github.com/EtheaDev/SVGShellExtensions/raw/main/Images/PreviewThumbnailsDark.png)
+  ![img 2: Preview Panel Dark](https://github.com/EtheaDev/SVGShellExtensions/raw/main/Images/PreviewThumbnailsDark.png)
   #### Image 2
 
 </span>
@@ -45,7 +45,7 @@ Through this menu option, it is possible to change the font and the size <sup>*i
 <br>
 <span align="center">
 
-  ![img 1: Preview Panel Overview](https://github.com/EtheaDev/SVGShellExtensions/raw/main/Images/SettingsFont.png)
+  ![img 3: Settings Font](https://github.com/EtheaDev/SVGShellExtensions/raw/main/Images/SettingsFont.png)
   #### Image 3
 
 </span>
@@ -58,7 +58,7 @@ In the preview option of the menu it is possible to activate or deactivate the u
 <br>
 <span align="center">
 
-  ![img 1: Preview Panel Overview](https://github.com/EtheaDev/SVGShellExtensions/raw/main/Images/SettingsPreview.png)
+  ![img 4: Settings Preview](https://github.com/EtheaDev/SVGShellExtensions/raw/main/Images/SettingsPreview.png)
   #### Image 4
 
 </span>
@@ -71,7 +71,7 @@ The Text Colors <sup>*img 5*</sup> option allows to set the highlighting prefere
 <br>
 <span align="center">
 
-  ![img 1: Preview Panel Overview](https://github.com/EtheaDev/SVGShellExtensions/raw/main/Images/SettingsTextColors.png)
+  ![img 5: Settings Text Colors](https://github.com/EtheaDev/SVGShellExtensions/raw/main/Images/SettingsTextColors.png)
   #### Image 5
 
 </span>
@@ -84,7 +84,7 @@ By default, the program recognizes whether the Windows theme is light or dark to
 <br>
 <span align="center">
 
-  ![img 1: Preview Panel Overview](https://github.com/EtheaDev/SVGShellExtensions/raw/main/Images/SettingsTheme.png)
+  ![img 6: Settings Theme](https://github.com/EtheaDev/SVGShellExtensions/raw/main/Images/SettingsTheme.png)
   #### Image 6
 
 </span>
