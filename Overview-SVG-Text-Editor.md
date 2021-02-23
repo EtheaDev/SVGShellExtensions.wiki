@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/EtheaDev/SVGShellExtensions/main/Icons/logo.svg" alt="SVG Logo" width=50 height=50 align="right"/>
+<img src="https://raw.githubusercontent.com/EtheaDev/SVGShellExtensions/main/Icons/logo.svg" alt="SVG Text Editor Logo" width=50 height=50 align="right"/>
 
 About SVG Text Editor
 ---------------------
