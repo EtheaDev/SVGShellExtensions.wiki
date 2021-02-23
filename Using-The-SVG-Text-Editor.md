@@ -18,7 +18,7 @@
 <br>
 <span align="center">
 
-  ![img 1: Preview Panel Overview](https://github.com/EtheaDev/SVGShellExtensions/raw/main/Images/SVGTextEditorLight.png)
+  ![img 1: SVG Text Editor Light](https://github.com/EtheaDev/SVGShellExtensions/raw/main/Images/SVGTextEditorLight.png)
   #### Image 1
 
 </span>
@@ -27,7 +27,7 @@
 <br>
 <span align="center">
 
-  ![img 1: Preview Panel Overview](https://github.com/EtheaDev/SVGShellExtensions/raw/main/Images/SVGTextEditorDark.png)
+  ![img 2: SVG Text Editor Dark](https://github.com/EtheaDev/SVGShellExtensions/raw/main/Images/SVGTextEditorDark.png)
   #### Image 2
 
 </span>
@@ -48,7 +48,7 @@ Its search filters include options like case sensitivity, whole words only, and 
 <br>
 <span align="center">
 
-  ![img 1: Preview Panel Overview](https://github.com/EtheaDev/SVGShellExtensions/raw/main/Images/SearchText.png)
+  ![img 3: Search Text](https://github.com/EtheaDev/SVGShellExtensions/raw/main/Images/SearchText.png)
   #### Image 3
 
 </span>
