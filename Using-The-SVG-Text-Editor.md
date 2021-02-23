@@ -39,10 +39,6 @@
 - The tools are in the left side menu.
 - The SVG parser error panel is in the lower right corner below the image preview.
 
-### Image backlighting.
-
-Image backlighting comes in handy when the edges of the image are grayscale, as using the slider can lighten or darken the background allowing the image to stand out.
-
 ### SVG parser error panel.
 
 It helps by warning of the different types of errors when the SVG syntax is not correct.
