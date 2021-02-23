@@ -7,7 +7,7 @@ Multi-size preview can be useful to see if the image being edited can be disting
 <br>
 <span align="center">
 
-  ![img 1: Preview Panel Overview](https://github.com/EtheaDev/SVGShellExtensions/raw/main/Images/SVGTextEditorDark.png)
+  ![img 1: SVG Text Editor Dark](https://github.com/EtheaDev/SVGShellExtensions/raw/main/Images/SVGTextEditorDark.png)
   #### Image 1
 
 </span>
