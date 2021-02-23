@@ -7,7 +7,7 @@ In case that the complete installation that includes the [SVG Text Editor][1] ha
 <br>
 <span align="center">
 
-  ![img 1: Preview Panel Overview](https://github.com/EtheaDev/SVGShellExtensions/raw/main/Images/Context-Menu.png)
+  ![img 1: Context Menu](https://github.com/EtheaDev/SVGShellExtensions/raw/main/Images/Context-Menu.png)
   #### Image 1
 
 </span>
