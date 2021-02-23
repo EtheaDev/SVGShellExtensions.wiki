@@ -4,13 +4,13 @@
 
 ### These are some of the features it offers:
 
+- Improve text formatting (without modifying file).
+- Show or hide SVG text from preview.
 - Configurable image backlighting.
+- Different SVG rendering engines.
+- Change the text font and size.
 - Text syntax highlighting.
 - Change theme styles.
-- Choose between different SVG rendering engines.
-- Show or hide SVG text from preview.
-- Change the text size.
-- Improve text formatting (without modifying file).
 
 ### The panel can be activated by clicking on the button highlighted to the left <sup>*img 1*</sup> inside the file explorer.
 
