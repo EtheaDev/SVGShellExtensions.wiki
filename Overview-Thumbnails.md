@@ -1,6 +1,6 @@
 # Features
 
-## Display a preview of the image in the file thumbnail.
+## Displays a preview of SVG images in file thumbnails.
 
 Especially useful for those who work with many SVG files distributed in folders, allowing them to view all the images quickly <sup>*img 1*</sup> without having to open them one by one in the browser.
 
@@ -15,4 +15,3 @@ As the thumbnails are displayed on a transparent background, it is expected that
   #### Image 1
 
 </span>
-<br>
