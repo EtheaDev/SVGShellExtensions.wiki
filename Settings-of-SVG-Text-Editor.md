@@ -9,7 +9,7 @@ Through this menu option, it is possible to change the font and the size <sup>*i
 <br>
 <span align="center">
 
-  ![img 1: Preview Panel Overview](https://github.com/EtheaDev/SVGShellExtensions/raw/main/Images/SettingsFont.png)
+  ![img 1: Settings Font](https://github.com/EtheaDev/SVGShellExtensions/raw/main/Images/SettingsFont.png)
   #### Image 1
 
 </span>
@@ -22,7 +22,7 @@ In the preview option of the menu it is possible to activate or deactivate the u
 <br>
 <span align="center">
 
-  ![img 1: Preview Panel Overview](https://github.com/EtheaDev/SVGShellExtensions/raw/main/Images/SettingsPreview.png)
+  ![img 2: Settings Preview](https://github.com/EtheaDev/SVGShellExtensions/raw/main/Images/SettingsPreview.png)
   #### Image 2
 
 </span>
@@ -35,7 +35,7 @@ The Text Colors <sup>*img 3*</sup> option allows to set the highlighting prefere
 <br>
 <span align="center">
 
-  ![img 1: Preview Panel Overview](https://github.com/EtheaDev/SVGShellExtensions/raw/main/Images/SettingsTextColors.png)
+  ![img 3: Settings Text Colors](https://github.com/EtheaDev/SVGShellExtensions/raw/main/Images/SettingsTextColors.png)
   #### Image 3
 
 </span>
@@ -48,7 +48,7 @@ By default, the program recognizes whether the Windows theme is light or dark to
 <br>
 <span align="center">
 
-  ![img 1: Preview Panel Overview](https://github.com/EtheaDev/SVGShellExtensions/raw/main/Images/SettingsTheme.png)
+  ![img 4: Settings Theme](https://github.com/EtheaDev/SVGShellExtensions/raw/main/Images/SettingsTheme.png)
   #### Image 4
 
 </span>
