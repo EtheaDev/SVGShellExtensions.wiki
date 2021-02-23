@@ -6,7 +6,7 @@ A tool for exporting SVG images in PNG which can be accessed both from the [Cont
 <br>
 <span align="center">
 
-  ![img 1: Context-Menu](https://github.com/EtheaDev/SVGShellExtensions/raw/main/Images/Context-Menu.png)
+  ![img 1: Context Menu](https://github.com/EtheaDev/SVGShellExtensions/raw/main/Images/Context-Menu.png)
   #### Image 1
 
 </span>
