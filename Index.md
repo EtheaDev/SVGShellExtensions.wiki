@@ -12,4 +12,5 @@
   * [Preview of the SVG Image](Preview-of-the-SVG-Image)
   * [Settings of SVG Text Editor](Settings-of-SVG-Text-Editor)
 * [Overview SVG to PNG Converter](Overview-SVG-to-PNG-Converter)
+* [License](License)
 * [FAQ](FAQ)
