@@ -54,6 +54,26 @@ Its search filters include options like case sensitivity, whole words only, and 
 </span>
 <br>
 
+### Shortcuts actions
+
+| Shortcut             |  Description   |
+|----------------------|----------------|
+| `Ctrl`+`X`           | Cut            |
+| `Ctrl`+`C`           | Copy           |
+| `Ctrl`+`V`           | Paste          |
+| `Ctrl`+`Z`           | Undo           |
+| `Ctrl`+`A`           | Select All     |
+| `Ctrl`+`F`           | Search         |
+| `F3`                 | Search Again   |
+| `Ctrl`+`R`           | Replace        |
+| `Ctrl`+`T`           | Reformat Text  |
+| `Ctrl`+`Scroll-Up`   | Enlarge Font   |
+| `Ctrl`+`Scroll-Down` | Reduce Font    |
+| `Ctrl`+`E`           | Export as PNG  |
+| `Ctrl`+`S`           | Save Document  |
+| `Ctrl`+`F4`          | Close Document |
+| `Ctrl`+`X`           | Quit           |
+
 ### SVG parser error panel.
 
 It helps by warning of the different types of errors when the SVG syntax is not correct.
