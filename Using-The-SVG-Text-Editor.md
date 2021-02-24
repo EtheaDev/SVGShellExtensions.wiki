@@ -54,6 +54,10 @@ Its search filters include options like case sensitivity, whole words only, and 
 </span>
 <br>
 
+### SVG parser error panel.
+
+It helps by warning of the different types of errors when the SVG syntax is not correct.
+
 ### Shortcuts actions
 
 | Shortcut             |  Description   |
@@ -73,7 +77,3 @@ Its search filters include options like case sensitivity, whole words only, and 
 | `Ctrl`+`S`           | Save Document  |
 | `Ctrl`+`F4`          | Close Document |
 | `Ctrl`+`X`           | Quit           |
-
-### SVG parser error panel.
-
-It helps by warning of the different types of errors when the SVG syntax is not correct.
