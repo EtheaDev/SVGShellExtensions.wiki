@@ -76,4 +76,4 @@ It helps by warning of the different types of errors when the SVG syntax is not 
 | `Ctrl`+`E`           | Export as PNG  |
 | `Ctrl`+`S`           | Save Document  |
 | `Ctrl`+`F4`          | Close Document |
-| `Ctrl`+`X`           | Quit           |
+| `Ctrl`+`Q`           | Quit           |
