@@ -102,4 +102,4 @@ The settings file is located in the directory: <br>
 `%username%\AppData\Roaming\SVGPreviewHandler\Settings.ini`
 
 
-[1]: https://github.com/EtheaDev/SVGIconImageList
+[1]: https://github.com/EtheaDev/SVGIconImageList#user-content-performance-comparison
