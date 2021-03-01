@@ -21,7 +21,7 @@ A text editor that allows to see the changes in real time in the [SVG images pre
 The [use of SVG Text Editor][8] lies in being able to apply changes in the colors to optimize the harmony, as well as modify the other attributes values of the elements, either to simplify them and reduce the size of the file or even to learn how the data attribute (d) works in a path. It also has the main [settings][9] and functionalities that have made IDEs (Integrated development environment) so popular.
 
 ### Features
-- Supports Windows Vista, 7, 8 and 10 (only for 64 bits).
+- Supports Windows Vista, 7, 8 and 10 (for 32 bits and 64 bits).
 
 - Themes (Dark and Light) according to user preferences of Windows Theme
 
