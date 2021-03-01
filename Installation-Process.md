@@ -5,7 +5,7 @@
 
 ### Requirements
 
-- Supports Windows Vista, 7, 8 and 10 (only for 64 bits)
+- Supports Windows Vista, 7, 8 and 10 (for 32 bits and 64 bits)
 
 ### Installation
 
