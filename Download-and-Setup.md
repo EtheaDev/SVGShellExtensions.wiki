@@ -3,6 +3,9 @@
 - Download the [latest version][1] of the program and run it.
 - Choose the language of the application between English and Italian.
 - Close all other running applications.
+
+![Setup](https://github.com/EtheaDev/SVGShellExtensions/blob/main/Images/Setup.png)
+
 - Accept the terms of the license agreement.
 - Choose whether to include Shell Extensions in the installation or not. (Windows Explorer SVG Preview and Thumbnails)
 - Choose your icons creation preference.
