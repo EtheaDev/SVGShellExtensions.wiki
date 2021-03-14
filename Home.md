@@ -36,7 +36,7 @@ Look at this short video (1'47'') how to download, setup and use it:
 <br>
 <span align="center">
 
-[![SVGShellExtensions](https://youtu.be/sreRaEwWlao)
+[![SVGShellExtensions](https://img.youtube.com/vi/sreRaEwWlao/0.jpg)](https://www.youtube.com/watch?v=sreRaEwWlao)
 
 </span>
 
